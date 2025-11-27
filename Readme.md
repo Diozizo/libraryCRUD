@@ -6,19 +6,19 @@
 
  Voici la liste des membres du projet et leurs contributions respectives :
 
- * **Dhiaeddine MERAD** (N° Étudiant : [22408235])
+ * **Dhiaeddine MERAD**
    * **Module :** Gestion des Livres
    * **Détails :** Implémentation de l'ajout (addBook), de la modification (modifyBook), de la suppression (deleteBook) et de l'affichage paginé des livres (listBooks).
 
- * **Roumaissa TIBBICHE** (N° Étudiant : [22407391])
+ * **Roumaissa TIBBICHE**
    * **Module :** Recherche et Filtres
    * **Détails :** Développement des fonctionnalités de recherche par titre, auteur, genre, filtrage par plage d'années et recherche avancée.
 
- * **Ylies ABED** (N° Étudiant : [22201372])
+ * **Ylies ABED**
    * **Module :** Gestion des Emprunts
    * **Détails :** Gestion du processus d'emprunt (emprunter_livre) et de retour (retourner_livre), vérification des retards, et historique des mouvements.
 
- * **Tuan An Ta** (N° Étudiant : [22208335])
+ * **Tuan An Ta**
    * **Module :** Statistiques et Rapports
    * **Détails :** Calcul des statistiques de la bibliothèque (top auteurs, répartition par genre/décennie), exportation des rapports en HTML et conversion en PDF.
 
@@ -106,4 +106,4 @@
    * **PDF :** Conversion automatique du rapport HTML en fichier PDF professionnel via l'outil `wkhtmltopdf` (vérification de la présence de l'outil avant exécution).
 
  ---
- Projet réalisé dans le cadre du cours de Système d'Exploitation / Scripting Bash.
+ Projet réalisé dans le cadre du cours de Shell.
