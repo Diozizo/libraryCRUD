@@ -1,0 +1,101 @@
+# ID|Titre|Auteur|Année|Genre|Statut
+1|Les Misérables|Victor Hugo|1862|Roman|emprunté
+2|1984|George Orwell|1949|Science-Fiction|emprunté
+3|Le Petit Prince|Antoine de Saint-Exupéry|1943|Conte|emprunté
+4|L'Étranger|Albert Camus|1942|Roman|emprunté
+5|Dune|Frank Herbert|1965|Science-Fiction|emprunté
+6|Harry Potter 1|J.K. Rowling|1997|Fantastique|emprunté
+7|Le Seigneur des Anneaux|J.R.R. Tolkien|1954|Fantasy|emprunté
+8|Fondation|Isaac Asimov|1951|Science-Fiction|emprunté
+9|Orgueil et Préjugés|Jane Austen|1813|Romance|emprunté
+10|Shining|Stephen King|1977|Horreur|emprunté
+11|Le Meilleur des mondes|Aldous Huxley|1932|Science-Fiction|emprunté
+12|Crime et Châtiment|Fiodor Dostoïevski|1866|Roman|emprunté
+13|Madame Bovary|Gustave Flaubert|1857|Roman|emprunté
+14|Vingt mille lieues sous les mers|Jules Verne|1870|Aventure|emprunté
+15|Fahrenheit 451|Ray Bradbury|1953|Science-Fiction|emprunté
+16|Le Comte de Monte-Cristo|Alexandre Dumas|1844|Aventure|emprunté
+17|Don Quichotte|Miguel de Cervantes|1605|Roman|emprunté
+18|Guerre et Paix|Léon Tolstoï|1869|Historique|emprunté
+19|La Peste|Albert Camus|1947|Roman|emprunté
+20|Le Rouge et le Noir|Stendhal|1830|Roman|emprunté
+21|Germinal|Émile Zola|1885|Roman|emprunté
+22|L'Odyssée|Homère|-800|Épopée|emprunté
+23|Les Fleurs du mal|Charles Baudelaire|1857|Poésie|emprunté
+24|Bel-Ami|Guy de Maupassant|1885|Roman|emprunté
+25|Cyrano de Bergerac|Edmond Rostand|1897|Théâtre|emprunté
+26|Le Horla|Guy de Maupassant|1887|Fantastique|emprunté
+27|Voyage au bout de la nuit|Louis-Ferdinand Céline|1932|Roman|emprunté
+28|Les Trois Mousquetaires|Alexandre Dumas|1844|Aventure|emprunté
+29|Notre-Dame de Paris|Victor Hugo|1831|Roman|emprunté
+30|Lettres de mon moulin|Alphonse Daudet|1869|Nouvelles|emprunté
+31|Le Grand Meaulnes|Alain-Fournier|1913|Roman|emprunté
+32|Antigone|Jean Anouilh|1944|Théâtre|emprunté
+33|En attendant Godot|Samuel Beckett|1952|Théâtre|emprunté
+34|La Métamorphose|Franz Kafka|1915|Fantastique|emprunté
+35|Le Vieil Homme et la Mer|Ernest Hemingway|1952|Roman|emprunté
+36|Gatsby le Magnifique|F. Scott Fitzgerald|1925|Roman|emprunté
+37|Cent ans de solitude|Gabriel García Márquez|1967|Réalisme magique|emprunté
+38|L'Alchimiste|Paulo Coelho|1988|Conte|emprunté
+39|Da Vinci Code|Dan Brown|2003|Thriller|emprunté
+40|Hunger Games|Suzanne Collins|2008|Science-Fiction|emprunté
+41|Twilight|Stephenie Meyer|2005|Fantastique|emprunté
+42|Le Trône de fer|George R.R. Martin|1996|Fantasy|emprunté
+43|Ça|Stephen King|1986|Horreur|emprunté
+44|Misery|Stephen King|1987|Horreur|emprunté
+45|Sherlock Holmes|Arthur Conan Doyle|1887|Policier|emprunté
+46|Le Parrain|Mario Puzo|1969|Policier|emprunté
+47|Le Silence des agneaux|Thomas Harris|1988|Thriller|emprunté
+48|Jurassic Park|Michael Crichton|1990|Science-Fiction|emprunté
+49|La Nuit des temps|René Barjavel|1968|Science-Fiction|emprunté
+50|Clean Code|Robert C. Martin|2008|Informatique|emprunté
+51|The Pragmatic Programmer|Andrew Hunt|1999|Informatique|disponible
+52|Design Patterns|Gang of Four|1994|Informatique|disponible
+53|Introduction to Algorithms|Cormen|1990|Informatique|disponible
+54|Code Complete|Steve McConnell|1993|Informatique|disponible
+55|Refactoring|Martin Fowler|1999|Informatique|emprunté
+56|Head First Design Patterns|Eric Freeman|2004|Informatique|disponible
+57|Effective Java|Joshua Bloch|2001|Informatique|disponible
+58|Java Concurrency in Practice|Brian Goetz|2006|Informatique|disponible
+59|Domain-Driven Design|Eric Evans|2003|Informatique|disponible
+60|Patterns of Enterprise Application Architecture|Martin Fowler|2002|Informatique|disponible
+61|Enterprise Integration Patterns|Gregor Hohpe|2003|Informatique|disponible
+62|Working Effectively with Legacy Code|Michael Feathers|2004|Informatique|disponible
+63|Agile Software Development|Robert C. Martin|2002|Informatique|disponible
+64|Extreme Programming Explained|Kent Beck|1999|Informatique|disponible
+65|Test Driven Development|Kent Beck|2002|Informatique|disponible
+66|Continuous Delivery|Jez Humble|2010|Informatique|disponible
+67|The Mythical Man-Month|Fred Brooks|1975|Informatique|disponible
+68|Peopleware|Tom DeMarco|1987|Informatique|disponible
+69|Soft Skills|John Sonmez|2014|Informatique|disponible
+70|The Clean Coder|Robert C. Martin|2011|Informatique|disponible
+71|Naruto Vol 1|Masashi Kishimoto|1999|Manga|disponible
+72|One Piece Vol 1|Eiichiro Oda|1997|Manga|disponible
+73|Dragon Ball Vol 1|Akira Toriyama|1984|Manga|disponible
+74|Attack on Titan Vol 1|Hajime Isayama|2009|Manga|disponible
+75|Death Note Vol 1|Tsugumi Ohba|2003|Manga|disponible
+76|Fullmetal Alchemist Vol 1|Hiromu Arakawa|2001|Manga|disponible
+77|Bleach Vol 1|Tite Kubo|2001|Manga|disponible
+78|My Hero Academia Vol 1|Kohei Horikoshi|2014|Manga|disponible
+79|Demon Slayer Vol 1|Koyoharu Gotouge|2016|Manga|disponible
+80|Tokyo Ghoul Vol 1|Sui Ishida|2011|Manga|disponible
+81|Berserk Vol 1|Kentaro Miura|1989|Manga|disponible
+82|Hunter x Hunter Vol 1|Yoshihiro Togashi|1998|Manga|disponible
+83|Fairy Tail Vol 1|Hiro Mashima|2006|Manga|disponible
+84|Black Clover Vol 1|Yuki Tabata|2015|Manga|disponible
+85|Jujutsu Kaisen Vol 1|Gege Akutami|2018|Manga|disponible
+86|Chainsaw Man Vol 1|Tatsuki Fujimoto|2018|Manga|disponible
+87|Spy x Family Vol 1|Tatsuya Endo|2019|Manga|disponible
+88|Blue Lock Vol 1|Muneyuki Kaneshiro|2018|Manga|disponible
+89|Haikyu!! Vol 1|Haruichi Furudate|2012|Manga|disponible
+90|Slam Dunk Vol 1|Takehiko Inoue|1990|Manga|disponible
+91|Vagabond Vol 1|Takehiko Inoue|1998|Manga|disponible
+92|Monster Vol 1|Naoki Urasawa|1994|Manga|disponible
+93|20th Century Boys Vol 1|Naoki Urasawa|1999|Manga|disponible
+94|Pluto Vol 1|Naoki Urasawa|2003|Manga|disponible
+95|Akira Vol 1|Katsuhiro Otomo|1982|Manga|disponible
+96|Ghost in the Shell|Masamune Shirow|1989|Manga|disponible
+97|Battle Angel Alita|Yukito Kishiro|1990|Manga|disponible
+98|Nausicaä of the Valley of the Wind|Hayao Miyazaki|1982|Manga|disponible
+99|Goodnight Punpun|Inio Asano|2007|Manga|disponible
+100|Solanin|Inio Asano|2005|Manga|disponible
